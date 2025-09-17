@@ -1,0 +1,16 @@
+ipykernel
+langchain
+langgraph
+langchain-core 
+langchain-community
+langchain-groq
+python-dotenv
+arxiv
+wikipedia
+tavily-python
+langgraph-cli[inmem]
+transformers
+torch
+sentence-transformers
+langchain-huggingface
+faiss-cpu

@@ -1,0 +1,12 @@
+ipykernel
+fastapi
+sse_starlette
+uvicorn
+langchain
+langserve
+langchain-groq
+python-dotenv
+pydantic==2.10.6
+langchain-community
+transformers
+langchain-chroma
